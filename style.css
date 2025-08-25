@@ -1,0 +1,142 @@
+/* Reset margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: bisque;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+  
+  
+
+  #navbar {
+    background-color: #333;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end; 
+    gap: 20px; 
+  }
+  
+  #navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+  }
+  
+  
+  
+  /* Page title */
+  .page-title {
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    color: #333;
+  }
+  
+  /* Section styles */
+  section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  h2 {
+    color: #222;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Course cards */
+  .courses-card {
+    background-color: #fff8f0;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+  }
+  
+  .courses-card h3 {
+    color: #333;
+  }
+  
+  .courses-card a {
+    color: #1e90ff;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px 0;
+  }
+  
+  .courses-card p {
+    margin: 10px 0;
+  }
+  
+  .courses-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+  
+  /* Announcements list */
+  #announcements ul {
+    margin: 10px 0 20px 20px;
+  }
+  
+  /* Login form */
+  .login-form {
+    background-color: #f4f4f4;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    border: 1px solid #ccc;
+  }
+  
+  .login-form label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #333;
+  }
+  
+  .login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #999;
+  }
+  
+  .login-form button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  .login-form button:hover {
+    background-color: #555;
+  }
+  
+  /* Footer */
+  #footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+  }
+  
+
+
+
+  
+ 
+  

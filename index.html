@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <nav id="navbar">
+        <a href="#courses">Courses</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#login">Login</a> 
+    </nav>
+    <header>
+        <h1 class="page-title">Welcome to Our Learning Management System</h1>
+    </header>
+    <img src="online learning.jpg" alt="Learning Management System" height="890" width="100%">
+    <section id="courses">
+        <h2>Available Courses</h2>
+        <div class="courses-card">
+            <h3>JavaScript</h3>
+            <a href="https://youtu.be/ajdRvxDWH4w?list=PLGjplNEQ1it_oTvuLRNqXfz_v_0pq6unW">Javascript video</a>
+            <p>Learn JavaScript-the language that powers the web!
+                Master how to make websites interactive, dynamic, and user-friendly.
+                 A must-have skill for every aspiring web developer.</p>
+            <img src="JS.jpeg" alt="JS">
+        </div>
+
+        <div class="courses-card">
+            <h3>Python</h3>
+            <a href="https://youtu.be/nLRL_NcnK-4?si=517uC8zRzvIFZaJP">Python video</a>
+            <p>Learn python-the language that powers the web!
+                Master how to make websites interactive, dynamic, and user-friendly.
+                 A must-have skill for every aspiring web developer.</p>
+                <img src="Python.webp" alt="Python">
+        </div>
+
+        <div class="courses-card">
+            <h3>C++</h3>
+            <a href="https://youtu.be/bL-o2xBENY0?si=phFgUfOWJY0ifAiT">C++ video</a>
+            <p>Learn C++-the language that powers the web!
+                Master how to make websites interactive, dynamic, and user-friendly.
+                 A must-have skill for every aspiring web developer.</p>
+            <img src="C++.png" alt="C++">
+        </div>
+    </section>
+
+
+    <section id="announcements">
+        <h2>Latest Announcements</h2>
+        <p>Subject: Launch of the ANT Tech Course</p>
+        <p>Date: May 25, 2025</p>
+        <p>Course Highlights:</p>
+
+        <ul>
+            <li>Duration: 6 weeks (Online)</li>
+            <li>Start Date: June 10, 2025</li>
+            <li>Mode: Self-paced with weekly live sessions</li>
+            <li>Certificate upon completion</li>
+        </ul>
+        <p>This course is open to all students and professionals interested in building strong foundational and advanced knowledge in networking technologies.</p>
+        <p>How to Register:</p>
+        <p>
+            Visit the <a href="https://example.com/register" target="_blank">official registration page</a>
+            or contact the training department at:
+            <a href="mailto:training@anttech.org">training@anttech.org</a>
+          </p>
+           
+        <p>We look forward to your participation!<br>
+
+           <strong> — ANT Training Department</strong></p>
+    </section>
+
+
+    <section id="login">
+        <form class="login-form">
+            <h2>Course Login</h2>
+        
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+        
+            <label for="coursename">Course Name:</label>
+            <input type="text" id="coursename" name="coursename" required>
+        
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="10" max="100" required>
+        
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+        
+            <button type="submit">Login</button>
+          </form>
+    </section>
+    </main>
+</body>
+<footer id="footer">
+    <p>© 2025 LMS Web Interface. All rights reserved.</p>
+</footer>
+</html>
